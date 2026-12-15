@@ -14,13 +14,6 @@ spec:
   - host: aaron.fti.ukdw.ac.id
     http:
       paths:
-      - path: /api
-        pathType: Prefix
-        backend:
-          service:
-            name: thinkwell-api-service
-            port:
-              number: 8081
       - path: /
         pathType: Prefix
         backend:

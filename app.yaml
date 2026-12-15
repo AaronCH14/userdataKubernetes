@@ -50,16 +50,19 @@ spec:
       containers:
         - name: thinkwell-api
           image: aaronch14/thinkwell-api:v1
+          envFrom:
+            - secretRef:
+                name: thinkwell-secret
           ports:
-            - containerPort: 80
+            - containerPort: 3000
 ---
 apiVersion: v1
 kind: Service
 metadata:
-  name: thinkwell-api-service
+  name: api
 spec:
   selector:
     app: thinkwell-api
   ports:
-    - port: 8081
-      targetPort: 80
+    - port: 3000
+      targetPort: 3000
