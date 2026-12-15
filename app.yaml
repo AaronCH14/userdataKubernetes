@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: thinkwell-web
-          image: aaronch14/thinkwell-web:latest
+          image: aaronch14/thinkwell-web:v4
           ports:
             - containerPort: 80
 ---
@@ -49,7 +49,7 @@ spec:
     spec:
       containers:
         - name: thinkwell-api
-          image: aaronch14/thinkwell-api:latest
+          image: aaronch14/thinkwell-api:v1
           ports:
             - containerPort: 80
 ---
